@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.hero_container {
+  width: 90%;
+  margin: auto;
+}
+.hero_container h1 {
+  display: flex;
+  justify-content: center;
+  font-size: 50px;
+  font-weight: 600;
+  margin-top: 50px;
+}
+.phone {
+  margin-top: 8%;
+  display: flex;
+}
+.product_img img {
+  width: 32%;
+}
+
+.steam_deck {
+  margin-top: 6%;
+  display: flex;
+}
+.product_img img {
+  width: 100%;
+}
+.product_img h2 {
+  display: flex;
+  justify-content: center;
+}
+.product_count {
+  width: 33.33%;
+  justify-content: center;
+  display: flex;
+  margin-top: 8%;
+}
+.product_count button {
+  width: 60px;
+  height: 45px;
+  border: transparent;
+  border-radius: 10px;
+  color: white;
+}
+.product_count input {
+  border-radius: 15px;
+  width: 60%;
+  height: 40px;
+  text-align: center;
+  border: groove;
+  margin: 0 5px;
+}
+.product_price {
+  width: 33.33%;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+  margin-top: 6%;
+}
+.product_img {
+  width: 33.33%;
+}
+.plus {
+  background-color: #1c8455;
+  font-size: 22px;
+}
+.minus {
+  background-color: #dc3546;
+  font-size: 30px;
+}
+.final_section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 100px;
+  background-color: #f4b544;
+  align-items: center;
+  min-height: 15vh;
+}
+.info {
+  width: 34%;
+  display: flex;
+  justify-content: center;
+}
+.info h2 {
+}
+.total_price {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+}
+.total_price h2 {
+}
+.inside_element {
+  font-size: 21px;
+  text-align: center;
+}

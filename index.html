@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/script.js" defer></script>
+  </head>
+  <body>
+    <div class="hero_container">
+      <h1>interective shopping cart</h1>
+      <div class="phone">
+        <div class="product_img">
+          <img
+            src="img/Honor-200-Pro-review-image-1-scaled.jpg"
+            alt="honor 400 pro"
+          />
+          <h2>honor 400 pro</h2>
+        </div>
+        <div class="product_count">
+          <button onclick="handelProductChange(`phone`,false)" class="minus">
+            -
+          </button>
+          <input id="phone-count" type="text" value="1" />
+          <button onclick="handelProductChange(`phone`,true)" class="plus">
+            +
+          </button>
+        </div>
+        <div class="product_price">
+          <h3>$<span id="phone-total">800</span></h3>
+        </div>
+      </div>
+      <div class="steam_deck">
+        <div class="product_img">
+          <img src="img/maxresdefault.jpg" alt="steam deck" />
+          <h2>steam deck</h2>
+        </div>
+        <div class="product_count">
+          <button
+            onclick="handelProductChange(`steam_deck`,false)"
+            class="minus"
+          >
+            -
+          </button>
+          <input id="steam_deck-count" type="text" value="1" />
+          <button onclick="handelProductChange(`steam_deck`,true)" class="plus">
+            +
+          </button>
+        </div>
+        <div class="product_price">
+          <h3>$<span id="steam_deck-total">649</span></h3>
+        </div>
+      </div>
+    </div>
+    <div class="final_section">
+      <div class="info">
+        <div class="inside_element">
+          <h2>sub total :</h2>
+          <h2>tax :</h2>
+          <h2>grand price :</h2>
+        </div>
+      </div>
+      <div class="total_price">
+        <div class="inside_element">
+          <h2>$<span id="sub_total">1449</span></h2>
+          <h2>$<span id="tax">164.97</span></h2>
+          <h2>$<span id="grand_total">1613.97</span></h2>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
